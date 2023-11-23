@@ -6,6 +6,7 @@
 * It included a mouse ,  a bit-mapped scheme, Windows-based user interface, and a local network
 Connection (Ethernet).
 * The Xerox Alto had a significant impact on the design of many different computers and software platforms, such as the Apple Macintosh, IBM-compatible PC, Windows, Mac OS.
+* It support an operating system based on a graphical user interface (GUI).
 ### Some key features and contributions of the Xerox Alto: 
 * A bit-mapped graphics display integrated with a computer .
 * A mouse, which was invented earlier, but included on every Alto and used extensively in the user interface.
