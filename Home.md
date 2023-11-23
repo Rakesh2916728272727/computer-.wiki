@@ -13,3 +13,16 @@ Connection (Ethernet).
 * A local area network (LAN), which became the precursor to the Ethernet.
 * A user interface based on Windows and featuring a WYSIWYG (what you see is what you get) editor.
 
+# Measuring Performance
+* Performance targets have been set by designers since the early days of computing. 
+* * For example, the IBM Stretch (7030) was supposed to be 100 times faster than the fastest computer at the time, and the ENIAC was supposed to be 1000 times faster than the Harvard Mark-I. 
+* However, it was unclear how this performance was going to be evaluated.
+* The original measure of performance was the time required to
+perform an individual operation, such as addition. Since most
+instructions took the same execution time, the timing of one was the same as the others. As the execution times of instructions in a computer became more diverse, however, the time required for one operation was no longer useful for comparisons.
+* To consider these differences, an instruction mix was calculated by measuring the relative frequency of instructions in a computer across many programs. Multiplying the time for each instruction by its weight in the mix gave the user the average instruction execution
+time. (If measured in clock cycles, average instruction execution time is the same as average CPI.) Since instruction sets were similar,
+this was a more precise comparison than add times. From average instruction execution time, then, it was only a small step to MIPS(Million instructions per second). MIPS had the virtue of being easy to understand; hence, it grew in popularity.
+
+
+
