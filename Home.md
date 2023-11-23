@@ -167,43 +167,12 @@ Connection (Ethernet).
 * A local area network (LAN), which became the precursor to the Ethernet.
 * A user interface based on Windows and featuring a WYSIWYG (what you see is what you get) editor.
 
-# Measuring Performance
-* Performance targets have been set by designers since the early days of computing. 
-* * For example, the IBM Stretch (7030) was supposed to be 100 times faster than the fastest computer at the time, and the ENIAC was supposed to be 1000 times faster than the Harvard Mark-I. 
-* However, it was unclear how this performance was going to be evaluated.
-* The original measure of performance was the time required to
-perform an individual operation, such as addition. Since most
-instructions took the same execution time, the timing of one was the same as the others. As the execution times of instructions in a computer became more diverse, however, the time required for one operation was no longer useful for comparisons.
-* To consider these differences, an instruction mix was calculated by measuring the relative frequency of instructions in a computer across many programs. Multiplying the time for each instruction by its weight in the mix gave the user the average instruction execution
-time. Since instruction sets were similar,this was a more precise comparison than add times. From average instruction execution time, then, it was only a small step to MIPS(Million instructions per second) hence, MIPS grew in popularity.
 
 
 
 
 
-*MEASURING PERFORMANCE*
-
-Performance Observation
-* ENIAC was to be 1000 times faster than the Harvard Mark-I
-* IBM Stretch (7030) was to be 100 times faster than the fastest computer then in existence.
-* The original measure of performance was the time required to perform an individual operation, such as addition.
-
-What is Average instruction execution time?
-
-Time for each instruction * weight in the mix
- 
-* Since instruction sets were similar,this was a more precise comparison than add times. 
-* From average instruction execution time, then, it was only a small step to MIPS.
-* MIPS had the virtue of being easy to understand; hence, it grew in popularity.
-
-*THE QUEST FOR AN AVERAGE PROGRAM*
-
-As processors were becoming more sophisticated and relied on memory hierarchies and pipelining, a single execution time for each instruction no longer existed; neither execution time nor MIPS, therefore, could be calculated from the instruction mix and the manual.
-
-Lets look into the Benchmarks 
-
-
-*MEASURING PERFORMANCE*
+**MEASURING PERFORMANCE**
 
 Performance Observation
 * ENIAC was to be 1000 times faster than the Harvard Mark-I
@@ -218,10 +187,10 @@ Time for each instruction * weight in the mix
 
 * Since instruction sets were similar, this was a more precise comparison than add times.
 * From average instruction execution time, then, it was only a small step to MIPS. 
-* MIPS had the virtue of being easy to understand; hence, it grew in
+* MIPS (Million instructions per second) had the virtue of being easy to understand; hence, it grew in
   popularity.
 
-*THE QUEST FOR AN AVERAGE PROGRAM*
+**THE QUEST FOR AN AVERAGE PROGRAM**
 
 As processors were becoming more sophisticated and relied on memory hierarchies and pipelining, a single execution time 
 for each instruction no longer existed; neither execution time nor MIPS, therefore, could be calculated from the instruction mix and the manual.
@@ -252,7 +221,7 @@ Why Kernels ?
   characterizing performance with kernels is most popular in this application class.
 
 
-*PERFORMANCE EVALUATION*
+****PERFORMANCE EVALUATION****
 
 What is SPEC?
 * SPEC is a group formed for the performance evaluation in 1988, by the representative companies such as Apollo/ Hewlett-
