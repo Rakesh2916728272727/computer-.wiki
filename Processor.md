@@ -37,7 +37,7 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 ### Cycle-by-Cycle Breakdown of LW Instruction Execution
 
-![LW TY](https://github.com/Rakesh2916728272727/computer-/assets/115996964/63aba14a-ddb4-4cd4-aa51-701a354041fe)
+
 
 
 * The first cycle involves utilizing memory to retrieve the instruction and update the program counter.
@@ -48,8 +48,7 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 ### Cycle-by-Cycle Breakdown of BEQ Instruction Execution
 
-![beq TY](https://github.com/Rakesh2916728272727/computer-/assets/115996964/ace5f416-0940-4e1d-bea3-ebfdc0963b31)
-
+![LW TY](https://github.com/Rakesh2916728272727/computer-/assets/115996964/63aba14a-ddb4-4cd4-aa51-701a354041fe)
 
 * The first cycle involves utilizing memory to retrieve the instruction and update the program counter
 
