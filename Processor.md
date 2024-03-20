@@ -14,6 +14,7 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 ### Cycle-by-Cycle Breakdown of R-Type Instruction Execution
 
+![r cy drawio](https://github.com/Rakesh2916728272727/computer-/assets/115996964/b3515f6f-2893-46f4-9e75-0b8dfc4b5b9c)
 
 
 * The first cycle involves utilizing memory to retrieve the instruction and update the program counter.
@@ -37,8 +38,7 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 ### Cycle-by-Cycle Breakdown of LW Instruction Execution
 
-
-
+![LW12 drawio](https://github.com/Rakesh2916728272727/computer-/assets/115996964/e113779e-7b49-4639-ba51-46683b7ba50e)
 
 * The first cycle involves utilizing memory to retrieve the instruction and update the program counter.
 * The second cycle involves reading one register from the register file, accessing only A, as the second address corresponds to the destination.
