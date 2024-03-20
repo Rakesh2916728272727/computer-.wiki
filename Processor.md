@@ -59,7 +59,7 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 ### Cycle-by-Cycle Breakdown of J Instruction Execution
 
-<img width="388" alt="J" src="https://github.com/Rakesh2916728272727/computer-/assets/115996964/9ce1cf46-fbae-4799-be07-2886da4821ca">
+<img width="288" alt="J" src="https://github.com/Rakesh2916728272727/computer-/assets/115996964/9ce1cf46-fbae-4799-be07-2886da4821ca">
 
 
 * The first cycle involves utilizing memory to retrieve the instruction and update the program counter.
