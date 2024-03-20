@@ -1,1 +1,5 @@
-err
+## Multi-cycle data path
+
+We had  data path where the key resources are memory , register file and ALU. and we have tried to use these as far as possible so that there is a maximum utilization of all the resources and all intermediate results we try to store in some registers. For example,  when instruction brought out from memory(Mem), it is stored in instruction register(IR), when data is read out from memory(Mem) it is stored in data register(DR). Similarly, operands from register file(RF) are brought out into registers A and B, and the results of ALU operation are kept in register called Res. So now we need to control all these components . All the registers may not change their states in every cycle. So  each register will have a signal indicating when does we write something into those registers?
+we have controls for the multiplexer  and similarly control for ALU register file and memory. But  since we have new components like registers, multiplexer  either change in their size or in their organization. We will have to redefine some of these control signals.
+So let's go back to the instructions first and examine how they are broken down into operations that are completed in various cycles.
