@@ -14,7 +14,7 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 ### Cycle-by-Cycle Breakdown of R-Type Instruction Execution
 
-<img width="398" alt="r -type" src="https://github.com/Rakesh2916728272727/computer-/assets/115996964/b2fb951b-1240-4847-adb7-1db624cc5e29">
+
 
 * The first cycle involves utilizing memory to retrieve the instruction and update the program counter.
 
@@ -26,7 +26,7 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 ### Cycle-by-Cycle Breakdown of SW Instruction Execution
 
-![SW TY](https://github.com/Rakesh2916728272727/computer-/assets/115996964/82157ae6-8a7d-4789-81bb-83b2a7695001)
+<img width="398" alt="r -type" src="https://github.com/Rakesh2916728272727/computer-/assets/115996964/b2fb951b-1240-4847-adb7-1db624cc5e29">
 
 
 * The first cycle involves utilizing memory to retrieve the instruction and update the program counter.
